@@ -1,0 +1,122 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: #111;
+      padding: 20px;
+      border-radius: 15px;
+      width: 350px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      color: #ffcc00;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      color: #fff;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 8px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      width: 100%;
+      background: #ffcc00;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff9900;
+    }
+    .footer {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      color: #aaa;
+      width: 100%;
+    }
+
+    
+
+    .curves {
+      margin-bottom: 15px;
+    }
+    svg path {
+      stroke-linecap: round;
+      stroke-width: 12;
+      fill: none;
+    }
+  #session-timer {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #ffcc00;
+  text-align: center;
+}
+
+/* Quitar flechas en todos los navegadores modernos */
+input[type=number] {
+  appearance: textfield;       /* estándar */
+  -moz-appearance: textfield;  /* Firefox */
+  -webkit-appearance: none;    /* Chrome, Safari, Edge */
+}
+
+/* Eliminar botones extra en Chrome/Safari */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#status {
+  margin-top: 15px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  display: none; /* oculto por defecto */
+}
+
+/* Éxito */
+#status.success {
+  background: #353635;
+  color: #ffcc00;
+  border: 1px solid #202020;
+  box-shadow: 0 2px 8px rgba(64, 66, 64, 0.2);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Error */
+#status.error {
+  background: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+  box-shadow: 0 2px 8px rgba(255, 0, 0, 0.2);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

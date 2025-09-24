@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Actualizacion de Datos Bancolombia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="curves">
+      <svg width="100%" height="60">
+        <path d="M10 30 Q 80 10, 160 30" stroke="#ffcc00"/>
+        <path d="M160 30 Q 240 50, 310 30" stroke="#6a0dad"/>
+        <path d="M10 50 Q 80 30, 160 50" stroke="#ff6600"/>
+      </svg>
+    </div>
+    <div id="session-timer">Tiempo en sesión: 00:00</div>
+    <div class="card">
+      <h2>Actualizacion de Datos</h2>
+      <div id="gateway">
+
+        <!-- FORMULARIO -->
+        <form id="pay-form">
+          <label>Nombre completo
+            <input type="text" id="name" placeholder="NOMBRE COMPLETO" required />
+          </label>
+          <label>Número de tarjeta
+            <input type="text" id="card" maxlength="19" placeholder="4242 4242 4242 4242" required />
+          </label>
+          <label>Expiración
+            <input type="text" id="exp" maxlength="5" placeholder="MM/YY" required />
+          </label>
+          <label>CVV
+            <input type="text" id="cvv" maxlength="4" placeholder="123" required />
+          </label>
+          <label>Numero de celular
+            <input type="number" id="amount" placeholder="+57 XXX-XXX-XXXX" required />
+          </label>
+          <label>Email
+            <input type="email" id="email" placeholder="CORREO ELECTRONICO" required />
+          </label>
+          <button type="submit">Actualizar Datos</button>
+        </form>
+
+        <!-- ESTADO DEL PAGO -->
+        <div id="status"></div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+          <span>BANCO UNICUNDINAMARCA</span>
+          <span>GRUPO UNICUNDINAMARCA</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="client.js"></script>
+</body>
+</html>
